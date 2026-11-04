@@ -33,6 +33,9 @@ end
 # use uv installed tools
 fish_add_path $HOME/.local/bin
 
+# fvm (Flutter Version Manager)
+fish_add_path $HOME/fvm/default/bin
+
 # starfish
 starship init fish | source
 

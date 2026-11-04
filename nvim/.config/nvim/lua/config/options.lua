@@ -38,7 +38,7 @@ opt.guicursor = {
 }
 
 -- ── 捲動 ────────────────────────────────────────────────
-o.scrolloff = 30 -- 游標上下方至少保留 30 行的捲動緩衝
+o.scrolloff = 5 -- 游標上下方至少保留 30 行的捲動緩衝
 o.sidescrolloff = 5 -- 游標左右方至少保留 5 欄的水平捲動緩衝
 opt.smoothscroll = true -- 啟用原生平滑捲動（取代 neoscroll.nvim 外掛）
 

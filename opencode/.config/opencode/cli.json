@@ -3,5 +3,11 @@
   "theme": {
     "name": "tokyonight",
     "mode": "dark"
+  },
+  "session": {
+    "permissions": "prompt"
+  },
+  "prompt": {
+    "image_preview": false
   }
 }
