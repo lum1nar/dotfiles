@@ -33,6 +33,8 @@ end, {})
 
 -- Use mason-lspconfig to auto anable LSP
 -- Use mason-lspconfig to auto install LSP
+
+vim.lsp.enable("dartls")
 return {
 	{
 		"mason-org/mason-lspconfig.nvim",

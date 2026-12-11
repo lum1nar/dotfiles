@@ -4,48 +4,9 @@
 
 [general]
 import = [
-    "~/dotfiles/alacritty/.config/alacritty/themes/themes/tokyo_night_moon.toml"
+    "~/dotfiles/alacritty/.config/alacritty/themes/themes/rose_pine_dawn.toml"
 ]
 
-# [colors.primary]
-# background = "0x191D23"
-# foreground = "0xC2CBDA"
-# bright_foreground = "0xDFE4ED"
-# [colors.normal]
-# black = "0x22272E"
-# red = "0xE7474C"
-# green = "0x86D1AE"
-# yellow = "0xF5B856"
-# blue = "0x849EE3"
-# magenta = "0xC8C5ED"
-# cyan = "0x4A9AA9"
-# white = "0xD7DDE9"
-#
-# [colors.bright]
-# black = "0x5A5E76"
-# red = "0xEA6A73"
-# green = "0x57C673"
-# yellow = "0xE7C58D"
-# blue = "0xBAC6EF"
-# magenta = "0xD3D0F0"
-# cyan = "0xB8DFD6"
-# white = "0xDFE4ED"
-#
-# [colors.cursor]
-# text = "0x22272E"
-# cursor = "0x86D1AE"
-#
-# [colors.selection]
-# text = "0xD7DDE9"
-# background = "0x1B2951"
-#
-# [colors.search.matches]
-# foreground = "0x191D23"
-# background = "0xFFFB52"
-#
-# [colors.search.focused_match]
-# foreground = "0x191D23"
-# background = "0xFFFB52"
 
 [cursor]
 style = "Block"
@@ -56,29 +17,29 @@ size = 11
 
 
 [font.normal]
-family = "CommitMono Nerd Font Mono"
+family = "Jetbrains Mono Nerd Font"
 style = "Regular"
 
 [font.bold]
-family = "CommitMono Nerd Font Mono"
+family = "Jetbrains Mono Nerd Font"
 style = "Bold"
 
 [font.bold_italic]
-family = "CommitMono Nerd Font Mono"
+family = "Jetbrains Mono Nerd Font"
 style = "Bold Italic"
 
 [font.italic]
-family = "CommitMono Nerd Font Mono"
+family = "Jetbrains Mono Nerd Font"
 style = "Italic"
 
 
 [font.offset]
-x = 2
-y = 16
+x = 0
+y = 8
 
 [font.glyph_offset]
-x = 1
-y = 8
+x = 0
+y = 4
 
 [scrolling]
 history = 10000

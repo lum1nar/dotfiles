@@ -26,7 +26,7 @@ o.sessionoptions = "buffers,curdir,folds,help,tabpages,winsize"
 
 -- ── 游標 ────────────────────────────────────────────────
 opt.cursorline = true -- 啟用當前行高亮
-opt.cursorlineopt = { "number" } -- 只高亮行號欄位，不高亮整行背景
+-- opt.cursorlineopt = { "number" } -- 只高亮行號欄位，不高亮整行背景
 
 -- 游標形狀與閃爍設定（依模式切換）
 opt.guicursor = {
