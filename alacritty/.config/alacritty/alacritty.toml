@@ -17,19 +17,19 @@ size = 11
 
 
 [font.normal]
-family = "JetbrainsMono Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Regular"
 
 [font.bold]
-family = "JetbrainsMono Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Bold"
 
 [font.bold_italic]
-family = "JetbrainsMono Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Bold Italic"
 
 [font.italic]
-family = "JetbrainsMono Nerd Font"
+family = "JetBrainsMono Nerd Font"
 style = "Italic"
 
 
